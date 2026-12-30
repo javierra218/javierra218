@@ -1,40 +1,23 @@
-# ¡Hola! Soy Javier Enrique Rojas Agredo 👋
+# Javier Rojas Agredo
 
-## Desarrollador de Software | Estudiante de Ingeniería de Sistemas
+Ingeniero de sistemas y desarrollador full stack. Trabajo con Java, Spring Boot, Angular y Vue.
 
-### Contacto
-- 📧 Correo electrónico: javierra218@gmail.com
-- 📱 Teléfono: +57 3005260081
-- 📍 Ciudad: Popayán - Cauca - Colombia
-- 💼 LinkedIn: [linkedin.com/in/javierra218](https://www.linkedin.com/in/javierra218)
+Aquí hay proyectos personales y de la universidad. Mi trabajo actual es confidencial y no está publicado.
 
-### Sobre Mí
-Soy estudiante de ingeniería de sistemas y desarrollador de software apasionado. Mi enfoque proactivo y perseverante me impulsa a alcanzar resultados sobresalientes y a superar las expectativas en todos los ámbitos de mi carrera profesional.
+## Proyectos
 
-### Educación
-- 🎓 Ingeniería de sistemas, Universidad del Cauca
+- **Listas de reproducción:** aplicación para crear y consultar listas de canciones, con inicio de sesión.
+  [API en Spring Boot](https://github.com/javierra218/playlist-api) · [Pantallas en Angular](https://github.com/javierra218/playlist-frontend)
+- **Gestión de horarios:** asignación de horarios y aulas, proyecto de la Universidad del Cauca.
+  [API en Spring Boot](https://github.com/javierra218/API_GestionHorario) · [Pantallas en Angular](https://github.com/javierra218/GestionHorario)
 
-### Experiencia
+## Tecnologías
 
-#### Desarrollador Full-stack (2022 - Proyecto, Gestión de Horarios)
-Contribuí al desarrollo de una aplicación para la gestión de horarios y asignación de aulas en la Universidad del Cauca, utilizando:
-- 🚀 Java Spring Boot (Back-End)
-- 🔧 Angular (Front-End)
-  
-- [Front-End Repository](https://github.com/javierra218/GestionHorario)
-- [API Repository](https://github.com/javierra218/API_GestionHorario)
+- **Desarrollo:** Java, Spring Boot, Angular, Vue, TypeScript, Python, PHP, React
+- **Bases de datos:** PostgreSQL, MySQL
+- **Pruebas y calidad:** JUnit, Mockito, Karma, SonarQube
+- **Herramientas:** Git, Docker, CI/CD, Linux
 
-#### Desarrollador FrontEnd (2023 - Proyecto, Evaluación de Proveedores)
-Parte del equipo de desarrollo del front-end para un proyecto clave en la Universidad del Cauca, utilizando:
-- 🅰️ Angular
-  
-- [Project Repository](https://github.com/project-II-unicauca-2023-2)
+## Contacto
 
-### Habilidades
-- 💻 PHP | C# | Python | JAVA
-- 🌐 Laravel | Springboot
-- 🛢️ MySQL/PostgreSQL | Oracle11g
-- 📝 GIT
-- 🅰️ Angular
-
-¡Gracias por visitar mi perfil! 😊
+[LinkedIn](https://www.linkedin.com/in/javierra218)
